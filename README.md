@@ -1,6 +1,6 @@
-# WallpaperTodo downloads
+# TodoWallpaper downloads
 
-Your to-dos on your wallpaper. https://todowallpaper.app
+TodoWallpaper is a to-do list wallpaper app: your to-dos on your wallpaper. https://todowallpaper.app
 
 | Platform | Download |
 |---|---|
